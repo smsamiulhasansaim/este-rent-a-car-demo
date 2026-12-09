@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ইস্টে রেন্ট এ কার | Este Rent A Car — কেরানীগঞ্জ, ঢাকা</title>
+<meta name="description" content="ইস্টে রেন্ট এ কার — কেরানীগঞ্জ, ঢাকার কার রেন্টাল সেবা। এয়ারপোর্ট পিকআপ, দৈনিক ও মাসিক ভাড়া, বিয়ে ও আউটস্টেশন ট্যুরের জন্য ড্রাইভারসহ গাড়ি।">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--dark:#101c2e;--acc:#b7791f;--accsoft:#f5c95c;--soft:#eef1f6;--bg:#faf9f5;--ink:#1c2733;--muted:#5b6a7a;--line:#e4e0d5}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Hind Siliguri',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.7;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Noto Serif Bengali',serif;line-height:1.3}
+.latin{font-family:'Archivo',serif;letter-spacing:.02em}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.container{max-width:1120px;margin:0 auto;padding:0 22px}
+::selection{background:var(--acc);color:#fff}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.22,.61,.36,1),transform .7s cubic-bezier(.22,.61,.36,1);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:box-shadow .3s ease,border-color .3s ease}
+header.scrolled{border-bottom-color:var(--line);box-shadow:0 6px 24px rgba(10,30,40,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:700;font-size:1.15rem;color:var(--dark)}
+.brand-mark{width:42px;height:42px;flex:none;border-radius:12px;background:var(--dark);display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(10,30,40,.25);color:var(--accsoft)}
+.brand small{display:block;font-family:'Archivo',serif;font-size:.66rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--acc);line-height:1.2}
+.nav-links{display:flex;gap:28px;font-weight:500;color:var(--muted)}
+.nav-links a{position:relative;padding:4px 0;transition:color .25s ease}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--acc);border-radius:2px;transition:width .3s ease}
+.nav-links a:hover{color:var(--dark)}
+.nav-links a:hover::after{width:100%}
+.nav-cta{background:var(--dark);color:#fff;padding:9px 20px;border-radius:999px;font-weight:600;font-size:.95rem;transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
+.nav-cta:hover{background:var(--acc);transform:translateY(-2px);box-shadow:0 8px 18px rgba(10,30,40,.25)}
+@media(max-width:760px){.nav-links{display:none}}
+.hero{position:relative;min-height:580px;display:flex;align-items:center;overflow:hidden;background:var(--dark)}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:heroZoom 14s cubic-bezier(.22,.61,.36,1) both}
+@keyframes heroZoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,24,32,.62) 0%,rgba(6,24,32,.5) 45%,rgba(6,24,32,.84) 100%)}
+.hero-inner{position:relative;z-index:2;text-align:center;padding:96px 22px 90px;color:#fff;width:100%}
+.hero-inner>*{animation:heroUp .9s cubic-bezier(.22,.61,.36,1) both}
+.hero-inner>*:nth-child(2){animation-delay:.12s}.hero-inner>*:nth-child(3){animation-delay:.24s}.hero-inner>*:nth-child(4){animation-delay:.36s}.hero-inner>*:nth-child(5){animation-delay:.48s}
+@keyframes heroUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.badge{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(6px);padding:7px 18px;border-radius:999px;font-size:.92rem}
+.badge svg{color:var(--accsoft)}
+.hero h1{font-size:clamp(2.1rem,6.4vw,3.6rem);margin:22px 0 14px;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.hero h1 em{font-style:normal;color:var(--accsoft)}
+.hero p.lead{max-width:680px;margin:0 auto 32px;color:#e8efec;font-size:1.12rem}
+.hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 28px;border-radius:999px;font-weight:700;font-size:1rem;transition:transform .25s ease,box-shadow .25s ease,background .25s ease,border-color .25s ease;cursor:pointer;border:none;font-family:inherit}
+.btn svg{flex:none}
+.btn:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(0,0,0,.28)}
+.btn-wa{background:#25d366;color:#062b16}
+.btn-wa:hover{background:#2fe07a}
+.btn-call{background:#fff;color:var(--dark)}
+.btn-call:hover{background:var(--bg)}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.65);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-meta{margin-top:36px;display:flex;gap:14px 34px;justify-content:center;flex-wrap:wrap;font-size:.96rem;color:#d8e6da}
+.hero-meta span{display:inline-flex;align-items:center;gap:8px}
+.hero-meta svg{color:var(--accsoft);flex:none}
+.hero-scroll{margin:44px auto 0;width:26px;height:42px;border:2px solid rgba(255,255,255,.55);border-radius:999px;position:relative}
+.hero-scroll::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:4px;background:#fff;animation:scrollDot 1.8s ease-in-out infinite}
+@keyframes scrollDot{0%{transform:translateY(0);opacity:1}70%{transform:translateY(12px);opacity:0}100%{opacity:0}}
+section{padding:84px 0}
+.sec-head{text-align:center;max-width:680px;margin:0 auto 48px}
+.kicker{display:inline-flex;align-items:center;gap:8px;color:var(--acc);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.82rem}
+.kicker::before,.kicker::after{content:"";width:26px;height:1.5px;background:var(--acc);border-radius:2px}
+.sec-head h2{font-size:clamp(1.6rem,4vw,2.15rem);color:var(--dark);margin:12px 0}
+.sec-head p{color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr;gap:36px}}
+.about-media{position:relative}
+.about-media img.main{width:100%;height:420px;object-fit:cover;border-radius:22px;box-shadow:0 24px 48px rgba(10,30,40,.16)}
+.about-media .stat{position:absolute;right:-14px;bottom:-22px;background:#fff;border-radius:18px;border:1px solid var(--line);box-shadow:0 24px 48px rgba(10,30,40,.16);padding:16px 20px;text-align:center}
+.about-media .stat b{display:block;font-size:1.5rem;color:var(--dark);line-height:1.2}
+.about-media .stat span{font-size:.85rem;color:var(--muted)}
+@media(max-width:560px){.about-media img.main{height:300px}.about-media .stat{right:8px;bottom:-18px;padding:12px 16px}}
+.about-copy h2{font-size:clamp(1.55rem,3.6vw,2rem);color:var(--dark);margin-bottom:14px}
+.about-copy>p{color:var(--muted);margin-bottom:26px}
+.about-points{display:grid;gap:14px}
+.about-points li{list-style:none;display:flex;gap:12px;align-items:flex-start}
+.about-points .tick{flex:none;width:26px;height:26px;border-radius:50%;background:var(--soft);color:var(--acc);display:flex;align-items:center;justify-content:center;margin-top:2px}
+.about-points b{color:var(--dark)}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px 26px;box-shadow:0 10px 30px rgba(10,30,40,.08);transition:transform .35s cubic-bezier(.22,.61,.36,1),box-shadow .35s ease,border-color .35s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(10,30,40,.14);border-color:#d8d0b8}
+.card .icon{width:54px;height:54px;border-radius:16px;background:var(--soft);color:var(--acc);display:flex;align-items:center;justify-content:center;margin-bottom:18px;transition:transform .35s ease,background .35s ease,color .35s ease}
+.card:hover .icon{transform:scale(1.08) rotate(-3deg);background:var(--dark);color:#fff}
+.card h3{font-size:1.16rem;color:var(--dark);margin-bottom:7px}
+.card p{color:var(--muted);font-size:.97rem}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px}
+.pcard{background:var(--bg);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(10,30,40,.08);transition:transform .35s cubic-bezier(.22,.61,.36,1),box-shadow .35s ease}
+.pcard:hover{transform:translateY(-8px);box-shadow:0 24px 48px rgba(10,30,40,.14)}
+.photo{overflow:hidden;aspect-ratio:4/3;position:relative}
+.photo img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.22,.61,.36,1)}
+.pcard:hover .photo img{transform:scale(1.08)}
+.ptag{position:absolute;top:14px;left:14px;background:rgba(6,24,32,.88);color:#fff;font-size:.82rem;font-weight:600;padding:5px 13px;border-radius:999px;backdrop-filter:blur(4px)}
+.pbody{padding:22px 22px 24px}
+.pbody h3{font-size:1.22rem;color:var(--dark)}
+.pbody p{color:var(--muted);font-size:.95rem;margin:4px 0 14px}
+.pfoot{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.price{font-weight:700;color:var(--acc);font-size:.95rem}
+.order-link{display:inline-flex;align-items:center;gap:7px;color:var(--dark);font-weight:700;font-size:.95rem;border-bottom:2px solid var(--acc);padding-bottom:2px;transition:color .25s ease,gap .25s ease;white-space:nowrap}
+.order-link:hover{color:var(--acc);gap:11px}
+.sec-note{text-align:center;margin-top:34px;color:var(--muted)}
+.sec-note a{color:var(--acc);font-weight:700;border-bottom:1.5px solid var(--acc)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+@media(max-width:820px){.split{grid-template-columns:1fr}}
+.panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:32px 28px;box-shadow:0 10px 30px rgba(10,30,40,.08)}
+.panel h3{color:var(--dark);margin-bottom:6px;font-size:1.3rem}
+.panel .sub{color:var(--muted);font-size:.95rem;margin-bottom:18px}
+.open-badge{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.9rem;padding:6px 14px;border-radius:999px;margin-bottom:16px}
+.open-badge .dot{width:9px;height:9px;border-radius:50%;background:currentColor;animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.75)}}
+.open-badge.open{background:#e3f4e4;color:#1d6b2e}
+.open-badge.closed{background:#fbe9e7;color:#a93226}
+.open-badge.unknown{background:#eef1f3;color:#55606a}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:12px 4px;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:600;color:var(--acc)}
+.hours tr:last-child td{border-bottom:none}
+.hours tr.today td{color:var(--dark);font-weight:700}
+.hours tr.today td:first-child::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--acc);margin-right:8px;vertical-align:1px}
+.contact-list{list-style:none;display:grid;gap:18px;margin-top:4px}
+.contact-list li{display:flex;gap:15px;align-items:flex-start}
+.contact-list .ic{width:46px;height:46px;flex:none;border-radius:13px;background:var(--soft);color:var(--acc);display:flex;align-items:center;justify-content:center;transition:background .3s ease,color .3s ease,transform .3s ease}
+.contact-list li:hover .ic{background:var(--dark);color:#fff;transform:translateY(-2px)}
+.contact-list b{display:block;color:var(--dark);font-size:.98rem}
+.contact-list span{color:var(--muted);font-size:.95rem}
+.contact-list a.link{color:var(--acc);font-weight:600;word-break:break-all}
+.contact-list a.link:hover{color:var(--dark)}
+.map-btn{display:inline-flex;align-items:center;gap:9px;margin-top:20px;border:1.5px solid var(--dark);color:var(--dark);padding:11px 22px;border-radius:999px;font-weight:700;transition:background .25s ease,color .25s ease,transform .25s ease,box-shadow .25s ease}
+.map-btn:hover{background:var(--dark);color:#fff;transform:translateY(-2px);box-shadow:0 10px 20px rgba(10,30,40,.22)}
+.order-box{margin-top:26px;background:linear-gradient(150deg,var(--dark),var(--acc));color:#fff;border-radius:18px;padding:26px 24px;text-align:center}
+.order-box h3{color:#fff;margin-bottom:6px}
+.order-box p{color:#e2ece4;font-size:.95rem;margin-bottom:18px}
+.order-box .btn-wa{box-shadow:0 10px 22px rgba(0,0,0,.25)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:640px){.form-grid{grid-template-columns:1fr}}
+.form-grid label{display:block;font-weight:600;color:var(--dark);font-size:.95rem;margin-bottom:6px}
+.form-grid input,.form-grid select,.form-grid textarea{width:100%;padding:13px 15px;border:1.5px solid var(--line);border-radius:12px;font-family:inherit;font-size:1rem;color:var(--ink);background:#fff;outline:none;transition:border-color .25s ease,box-shadow .25s ease}
+.form-grid input:focus,.form-grid select:focus,.form-grid textarea:focus{border-color:var(--acc);box-shadow:0 0 0 3px rgba(20,120,110,.12)}
+.form-grid .full{grid-column:1/-1}
+.form-note{margin-top:14px;font-size:.9rem;color:var(--muted);text-align:center}
+footer{background:var(--dark);color:#cfe2cb;padding:56px 0 28px}
+.foot{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.foot h3{color:#fff;margin-bottom:10px;font-size:1.15rem}
+.foot p,.foot a{font-size:.95rem}
+.foot a{color:#cfe2cb;transition:color .25s ease}
+.foot a:hover{color:#fff}
+.foot .latin{color:var(--accsoft);font-size:.85rem;letter-spacing:.18em;text-transform:uppercase}
+.demo-line{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);text-align:center;font-size:.9rem;color:#9dbf9a}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(0,0,0,.3);transition:transform .3s ease,box-shadow .3s ease}
+.wa-float:hover{transform:translateY(-4px) scale(1.05);box-shadow:0 16px 32px rgba(0,0,0,.34)}
+.notice{background:#fff8e6;border:1px solid #f0dfae;border-radius:14px;padding:14px 18px;color:#6b5a1e;font-size:.93rem;margin-top:26px}
+
+</style>
+</head>
+<body>
+<header id="siteHeader">
+  <div class="container nav">
+    <a class="brand" href="#top" aria-label="ইস্টে রেন্ট এ কার">
+      <span class="brand-mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg></span>
+      <span>ইস্টে রেন্ট এ কার<small>Este Rent A Car</small></span>
+    </a>
+    <nav class="nav-links"><a href="#about">আমাদের সম্পর্কে</a><a href="#services">সেবা</a><a href="#packages">গাড়ি</a><a href="#booking">বুকিং</a><a href="#contact">যোগাযোগ</a></nav>
+    <a class="nav-cta" href="tel:+8801711702225">কল করুন</a>
+  </div>
+</header>
+<section class="hero" id="top">
+  <img class="hero-bg" src="images/hero.jpg" alt="ড্রাইভার গাড়ির দরজা খুলে অতিথিকে স্বাগত জানাচ্ছেন" fetchpriority="high">
+  <div class="container hero-inner">
+    <div class="badge"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg> কার রেন্টাল — কেরানীগঞ্জ, ঢাকা</div>
+    <h1>যেখানে যেতে চান<br><em>গাড়ি সেখানেই</em></h1>
+    <p class="lead">ঢাকা থেকে সারা দেশে — এয়ারপোর্ট পিকআপ, দৈনিক ও মাসিক ভাড়া, বিয়ে-অনুষ্ঠান এবং আউটস্টেশন ট্যুরের জন্য ড্রাইভারসহ গাড়ি বুক করুন ফোন বা WhatsApp-এ।</p>
+    <div class="hero-btns">
+      <a class="btn btn-wa" href="https://wa.me/8801711702225?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%97%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF%20%E0%A6%AD%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BE%20%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.8l.4-.5c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.5 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg> WhatsApp-এ বুকিং করুন</a>
+      <a class="btn btn-call" href="tel:+8801711702225"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg> ০১৭১১-৭০২২২৫</a>
+    </div>
+    <div class="hero-meta"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> প্রতিদিন সকাল ৯টা — রাত ১২টা</span><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg> জিনজিরা রোড, কেরানীগঞ্জ, ঢাকা</span><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1 1 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg> ড্রাইভারসহ ভাড়া</span></div>
+    <div class="hero-scroll" aria-hidden="true"></div>
+  </div>
+</section>
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-media reveal">
+        <img class="main" src="images/hiace.jpg" alt="সাদা টয়োটা হাইএস মাইক্রোবাস" loading="lazy">
+        <div class="stat"><b>৯টা–১২টা</b><span>প্রতিদিন খোলা থাকে</span></div>
+      </div>
+      <div class="about-copy reveal" style="--d:.12s">
+        <div class="kicker">আমাদের সম্পর্কে</div>
+        <h2>ঢাকা থেকে সারা দেশে নির্ভরযোগ্য গাড়ি ভাড়া</h2>
+        <p>ইস্টে রেন্ট এ কার — কেরানীগঞ্জ, ঢাকা থেকে গাড়ি ভাড়ার সেবা। এয়ারপোর্ট থেকে শুরু করে দৈনন্দিন যাতায়াত, অফিস, বিয়ে আর লম্বা ট্যুর — প্রয়োজনের গাড়িটি বুক করুন ফোন বা WhatsApp-এ।</p>
+        <ul class="about-points"><li><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>ড্রাইভারসহ গাড়ি</b> — অভিজ্ঞ ড্রাইভারসহ গাড়ি ভাড়া</span></li><li><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>ঢাকা ও ঢাকার বাইরে</b> — শহরের ভেতরে এবং সারা দেশে যাতায়াত</span></li><li><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>সহজ বুকিং</b> — ফোন বা WhatsApp-এ দ্রুত সাড়া</span></li></ul>
+      </div>
+    </div>
+    <div class="why-grid" style="margin-top:64px"><div class="card reveal" style="--d:0.00s"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg></div><h3>বিভিন্ন ধরনের গাড়ি</h3><p>সেডান থেকে মাইক্রোবাস — প্রয়োজনের গাড়ি বেছে নিন।</p></div><div class="card reveal" style="--d:0.08s"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>প্রতিদিন খোলা</h3><p>সকাল ৯টা থেকে রাত ১২টা পর্যন্ত বুকিং করা যায়।</p></div><div class="card reveal" style="--d:0.16s"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1 1 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>নিরাপদ যাত্রা</h3><p>ড্রাইভারসহ গাড়িতে নিশ্চিন্তে যাতায়াত করুন।</p></div><div class="card reveal" style="--d:0.24s"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H12L13 2z"/></svg></div><h3>দ্রুত বুকিং</h3><p>ফোন বা WhatsApp-এ মেসেজ করলেই দ্রুত সাড়া।</p></div></div>
+  </div>
+</section>
+<section class="alt" id="services">
+  <div class="container">
+    <div class="sec-head reveal"><div class="kicker">আমাদের সেবা</div><h2>যেকোনো যাত্রার জন্য গাড়ি</h2><p>এয়ারপোর্ট থেকে বিয়ে-অনুষ্ঠান পর্যন্ত — প্রয়োজনের সেবাটি বেছে নিন।</p></div>
+    <div class="why-grid"><div class="card reveal" style="--d:0.00s"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg></div><h3>এয়ারপোর্ট পিকআপ ও ড্রপ</h3><p>বিমানবন্দর থেকে যাতায়াতের গাড়ির ব্যবস্থা।</p></div><div class="card reveal" style="--d:0.08s"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg></div><h3>দৈনিক ও মাসিক ভাড়া</h3><p>দিনের জন্য বা মাসের জন্য গাড়ি ভাড়া।</p></div><div class="card reveal" style="--d:0.16s"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.1 5.6 9 3 3.7 5.6a1 1 0 0 0-.7.9v12a1 1 0 0 0 1.4.9L9 17l5.1 2.6a1 1 0 0 0 1-.1l4.2-2.6a1 1 0 0 0 .7-.9v-12a1 1 0 0 0-1.4-.9L14.1 5.6z"/><path d="M9 3v14"/><path d="M15 5.6V19"/></svg></div><h3>আউটস্টেশন ট্যুর</h3><p>ঢাকার বাইরে ট্যুর ও লম্বা যাত্রার গাড়ি।</p></div><div class="card reveal" style="--d:0.24s"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></div><h3>বিয়ে ও অনুষ্ঠান</h3><p>বিয়ে ও অনুষ্ঠানের জন্য গাড়ির ব্যবস্থা।</p></div><div class="card reveal" style="--d:0.32s"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div><h3>কর্পোরেট ও অফিস ভাড়া</h3><p>অফিস ও কোম্পানির নিয়মিত যাতায়াতের গাড়ি।</p></div><div class="card reveal" style="--d:0.40s"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M15.5 3.13a4 4 0 0 1 0 7.75"/></svg></div><h3>পরিবার ও গ্রুপ ট্যুর</h3><p>পরিবার ও বড় দলের ভ্রমণের গাড়ি।</p></div></div>
+  </div>
+</section>
+<section id="packages">
+  <div class="container">
+    <div class="sec-head reveal"><div class="kicker">গাড়ির ধরন</div><h2>কোন গাড়ি লাগবে?</h2><p>ঢাকায় সাধারণ ভাড়ার গাড়ির ধরনগুলো — কোন গাড়ি কবে পাওয়া যাবে ও ভাড়া কত, WhatsApp-এ জেনে নিন।</p></div>
+    <div class="grid"><article class="pcard reveal" style="--d:0.00s"><div class="photo"><img src="images/sedan.jpg" alt="সেডান — প্রাইভেট কার" loading="lazy"><span class="ptag">৩ জন</span></div><div class="pbody"><h3>সেডান — প্রাইভেট কার</h3><p>শহরের ভেতরে ও ঢাকার বাইরে যাতায়াতের জন্য।</p><div class="pfoot"><span class="price">দাম জানতে যোগাযোগ করুন</span><a class="order-link" href="https://wa.me/8801711702225?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%97%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF%20%E0%A6%AD%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BE%20%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4%20%E2%80%94%20%E0%A6%B8%E0%A7%87%E0%A6%A1%E0%A6%BE%E0%A6%A8%20%E2%80%94%20%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%87%E0%A6%AD%E0%A7%87%E0%A6%9F%20%E0%A6%95%E0%A6%BE%E0%A6%B0" target="_blank" rel="noopener">বুকিং করুন <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></article><article class="pcard reveal" style="--d:0.08s"><div class="photo"><img src="images/noah.jpg" alt="নোয়া / মাইক্রোবাস" loading="lazy"><span class="ptag">৬–৭ জন</span></div><div class="pbody"><h3>নোয়া / মাইক্রোবাস</h3><p>পরিবার ও ছোট দলের ভ্রমণের জন্য।</p><div class="pfoot"><span class="price">দাম জানতে যোগাযোগ করুন</span><a class="order-link" href="https://wa.me/8801711702225?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%97%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF%20%E0%A6%AD%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BE%20%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4%20%E2%80%94%20%E0%A6%A8%E0%A7%8B%E0%A6%AF%E0%A6%BC%E0%A6%BE%20/%20%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%AC%E0%A6%BE%E0%A6%B8" target="_blank" rel="noopener">বুকিং করুন <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></article><article class="pcard reveal" style="--d:0.16s"><div class="photo"><img src="images/hiace.jpg" alt="হাইএস" loading="lazy"><span class="ptag">১০–১২ জন</span></div><div class="pbody"><h3>হাইএস</h3><p>বড় দল, ট্যুর ও অনুষ্ঠানের জন্য।</p><div class="pfoot"><span class="price">দাম জানতে যোগাযোগ করুন</span><a class="order-link" href="https://wa.me/8801711702225?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%97%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF%20%E0%A6%AD%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BE%20%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4%20%E2%80%94%20%E0%A6%B9%E0%A6%BE%E0%A6%87%E0%A6%8F%E0%A6%B8" target="_blank" rel="noopener">বুকিং করুন <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></article><article class="pcard reveal" style="--d:0.24s"><div class="photo"><img src="images/prado.jpg" alt="এসইউভি" loading="lazy"><span class="ptag">৬ জন</span></div><div class="pbody"><h3>এসইউভি</h3><p>আরামদায়ক ও উঁচু গাড়িতে লম্বা যাত্রার জন্য।</p><div class="pfoot"><span class="price">দাম জানতে যোগাযোগ করুন</span><a class="order-link" href="https://wa.me/8801711702225?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%97%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF%20%E0%A6%AD%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BE%20%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4%20%E2%80%94%20%E0%A6%8F%E0%A6%B8%E0%A6%87%E0%A6%89%E0%A6%AD%E0%A6%BF" target="_blank" rel="noopener">বুকিং করুন <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></article></div>
+    <p class="sec-note reveal">গাড়ির ভাড়া ও উপলব্ধতা জানতে <a href="https://wa.me/8801711702225">WhatsApp করুন</a> অথবা <a href="tel:+8801711702225">কল করুন ০১৭১১-৭০২২২৫</a>।</p>
+    <div class="notice reveal">দ্রষ্টব্য: গাড়ির তালিকা ও ভাড়া প্রতিষ্ঠানটি কোথাও প্রকাশ করেনি। উপরের ধরনগুলো ঢাকায় সাধারণ ভাড়ার ক্যাটাগরি হিসেবে দেখানো হয়েছে — কোন গাড়ি কবে পাওয়া যাবে ও ভাড়া কত, WhatsApp-এ জেনে নিন।</div>
+  </div>
+</section>
+<section class="alt" id="booking">
+  <div class="container" style="max-width:760px">
+    <div class="sec-head reveal"><div class="kicker">গাড়ি বুকিং</div><h2>গাড়ি বুক করতে চান?</h2><p>ফরমটি পূরণ করুন — আপনার তথ্যসহ WhatsApp মেসেজ খুলবে, আমরা দ্রুত সাড়া দেব।</p></div>
+    <div class="panel reveal">
+      <div class="form-grid"><div><label for="f_car">গাড়ির ধরন</label><select id="f_car"><option value="সেডান — প্রাইভেট কার">সেডান — প্রাইভেট কার</option><option value="নোয়া / মাইক্রোবাস">নোয়া / মাইক্রোবাস</option><option value="হাইএস">হাইএস</option><option value="এসইউভি">এসইউভি</option><option value="অন্যান্য">অন্যান্য</option></select></div><div><label for="f_pickup">কোথা থেকে যাবেন</label><input id="f_pickup" type="text" placeholder="যেমন: জিনজিরা, কেরানীগঞ্জ"></div><div><label for="f_dest">কোথায় যাবেন</label><input id="f_dest" type="text" placeholder="যেমন: কক্সবাজার"></div><div><label for="f_date">যাত্রার তারিখ</label><input id="f_date" type="date" placeholder=""></div><div><label for="f_name">আপনার নাম</label><input id="f_name" type="text" placeholder="আপনার নাম লিখুন"></div><div><label for="f_phone">ফোন নম্বর</label><input id="f_phone" type="tel" placeholder="01XXXXXXXXX"></div></div>
+      <div style="margin-top:20px;text-align:center">
+        <button class="btn btn-wa" id="bookBtn" type="button"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.8l.4-.5c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.5 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg> WhatsApp-এ পাঠান</button>
+      </div>
+      <p class="form-note">ফরমটি পূরণ করে পাঠালে আপনার তথ্যসহ WhatsApp মেসেজ খুলবে — কোনো পেমেন্ট বা অনলাইন পেমেন্ট এখানে নেওয়া হয় না।</p>
+    </div>
+  </div>
+</section>
+<section id="hours">
+  <div class="container">
+    <div class="sec-head reveal"><div class="kicker">খোলার সময় ও যোগাযোগ</div><h2>আমাদের খুঁজে পান</h2></div>
+    <div class="split">
+      <div class="panel reveal">
+        <h3>খোলার সময়</h3>
+        <p class="sub">সপ্তাহের সাত দিনই খোলা থাকে</p>
+        <span class="open-badge" id="openBadge"><span class="dot"></span><span id="openText">যাচাই করা হচ্ছে…</span></span>
+        <table class="hours" id="hoursTable"><tr data-day="6"><td>শনিবার</td><td>সকাল ৯:০০ — রাত ১২:০০</td></tr><tr data-day="0"><td>রবিবার</td><td>সকাল ৯:০০ — রাত ১২:০০</td></tr><tr data-day="1"><td>সোমবার</td><td>সকাল ৯:০০ — রাত ১২:০০</td></tr><tr data-day="2"><td>মঙ্গলবার</td><td>সকাল ৯:৩০ — রাত ১২:০০</td></tr><tr data-day="3"><td>বুধবার</td><td>সকাল ৯:০০ — রাত ১২:০০</td></tr><tr data-day="4"><td>বৃহস্পতিবার</td><td>সকাল ৯:০০ — রাত ১২:০০</td></tr><tr data-day="5"><td>শুক্রবার</td><td>সকাল ৯:০০ — রাত ১২:০০</td></tr></table>
+        
+      </div>
+      <div class="panel reveal" style="--d:.12s" id="contact">
+        <h3>যোগাযোগ</h3>
+        <p class="sub">গাড়ি বুকিং বা যেকোনো তথ্যের জন্য যোগাযোগ করুন</p>
+        <ul class="contact-list"><li><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></div><div><b>ফোন</b><a class="link" href="tel:+8801711702225">+880 1711-702225</a></div></li><li><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.8l.4-.5c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.5 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg></div><div><b>WhatsApp</b><a class="link" href="https://wa.me/8801711702225" target="_blank" rel="noopener">wa.me/8801711702225</a></div></li><li><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2.1-.1-2.1 0-3.6 1.3-3.6 3.7V11H8.3v3h2.4v7h2.8z"/></svg></div><div><b>ফেসবুক</b><a class="link" href="https://www.facebook.com/EsteRentACar" target="_blank" rel="noopener">Este Rent A Car — ফেসবুক পেজ</a></div></li><li><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><b>ঠিকানা</b><span>জিনজিরা রোড, কেরানীগঞ্জ, ঢাকা</span></div></li></ul>
+        <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=23.703078%2C90.389529" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg> গুগল ম্যাপে দেখুন</a>
+        <div class="order-box">
+          <h3>গাড়ি বুক করতে চান?</h3>
+          <p>WhatsApp-এ মেসেজ করুন অথবা সরাসরি কল করুন — আমরা দ্রুত সাড়া দেব।</p>
+          <a class="btn btn-wa" href="https://wa.me/8801711702225?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%97%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF%20%E0%A6%AD%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BE%20%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener">WhatsApp-এ যোগাযোগ করুন</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="container">
+    <div class="foot">
+      <div><h3>ইস্টে রেন্ট এ কার</h3><p class="latin">Este Rent A Car</p><p>কার রেন্টাল সেবা<br>কেরানীগঞ্জ, ঢাকা</p></div>
+      <div><h3>যোগাযোগ</h3><p>ফোন: <a href="tel:+8801711702225">০১৭১১-৭০২২২৫</a><br>WhatsApp: <a href="https://wa.me/8801711702225" target="_blank" rel="noopener">wa.me/8801711702225</a><br>ফেসবুক: <a href="https://www.facebook.com/EsteRentACar" target="_blank" rel="noopener">Este Rent A Car</a></p></div>
+      <div><h3>খোলার সময়</h3><p>প্রতিদিন: সকাল ৯:০০ — রাত ১২:০০<br>মঙ্গলবার: সকাল ৯:৩০ থেকে</p></div>
+    </div>
+    <div class="demo-line">ডেমো ওয়েবসাইট — NORTH Developer RNG</div>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/8801711702225" target="_blank" rel="noopener" aria-label="WhatsApp-এ যোগাযোগ করুন"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" stroke="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.8l.4-.5c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.5 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg></a>
+<script>
+(function(){
+  var header=document.getElementById('siteHeader');
+  var onScroll=function(){header.classList.toggle('scrolled',window.scrollY>8)};
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}});
+  },{threshold:.12,rootMargin:'0px 0px -32px 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+  var closeMin={0:[540,1440],1:[540,1440],2:[570,1440],3:[540,1440],4:[540,1440],5:[540,1440],6:[540,1440]};
+  try{
+    var now=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Dhaka'}));
+    var day=now.getDay(), mins=now.getHours()*60+now.getMinutes();
+    document.querySelectorAll('#hoursTable tr').forEach(function(tr){
+      if(parseInt(tr.getAttribute('data-day'),10)===day) tr.classList.add('today');
+    });
+    var badge=document.getElementById('openBadge'), txt=document.getElementById('openText');
+    var h=closeMin[day];
+    if(!h||h[0]===null){badge.classList.add('unknown');txt.textContent='আজকের সময় ফোনে জেনে নিন';}
+    else if(mins>=h[0]&&mins<h[1]){badge.classList.add('open');txt.textContent='এখন খোলা আছে';}
+    else{badge.classList.add('closed');txt.textContent='এখন বন্ধ আছে';}
+  }catch(e){document.getElementById('openBadge').style.display='none';}
+  var btn=document.getElementById('bookBtn');
+  if(btn){btn.addEventListener('click',function(){
+    var ids=["f_car","f_pickup","f_dest","f_date","f_name","f_phone"], labels={"f_car":"গাড়ির ধরন","f_pickup":"কোথা থেকে যাবেন","f_dest":"কোথায় যাবেন","f_date":"যাত্রার তারিখ","f_name":"আপনার নাম","f_phone":"ফোন নম্বর"}, parts=['আসসালামু আলাইকুম, আমি গাড়ি ভাড়া করতে চাই।'];
+    ids.forEach(function(id){
+      var el=document.getElementById(id);
+      var v=el?el.value.trim():'';
+      if(v){parts.push(labels[id]+': '+v);}
+    });
+    var url='https://wa.me/8801711702225?text='+encodeURIComponent(parts.join('\n'));
+    window.open(url,'_blank');
+  });}
+})();
+</script>
+</body>
+</html>
